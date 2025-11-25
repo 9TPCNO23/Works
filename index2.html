@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Styled HTML Form</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: Arial, sans-serif;
+      background: rgb(18, 114, 98)
+    }
+
+    .form {
+      background-color: white;
+      width: 350px;
+      border: none;
+      border-radius: 20px;
+      padding: 25px;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .form h1 {
+      text-align: center;
+      margin-bottom: 10px;
+      color: #276678;
+    }
+
+    label {
+      font-weight: bold;
+      margin-bottom: 5px;
+      display: block;
+    }
+
+    input[type="text"],
+    input[type="password"] {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+
+    .options {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .submit input {
+      width: 100%;
+      padding: 12px;
+      background-color: #276678;
+      border: none;
+      border-radius: 8px;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .submit input:hover {
+      background-color: #1687a7;
+    }
+  </style>
+</head>
+<body>
+  <div class="form">
+    <h1>HTML FORM</h1>
+    
+    <label for="username">Name:</label>
+    <input type="text" id="username" name="username" placeholder="Enter your username" required>
+
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" placeholder="Enter a Password" required>
+
+    <div class="options">
+      <label>Gender:</label>
+      <label><input type="radio" name="gender" required> Male</label>
+      <label><input type="radio" name="gender" required> Female</label>
+    </div>
+
+    <div class="options">
+      <label>Select your Favourite:</label>
+      <label><input type="checkbox" name="book" value="power"> 48 Laws of Power</label>
+      <label><input type="checkbox" name="book" value="stoicism"> Stoicism</label>
+      <label><input type="checkbox" name="book" value="superman"> Superman Comic</label>
+      <label><input type="checkbox" name="book" value="nature"> Laws of Human Nature</label>
+      <label><input type="checkbox" name="book" value="relativity"> Theory of Relativity</label>
+    </div>
+
+    <div class="submit">
+      <input type="submit" value="Submit">
+    </div>
+  </div>
+</body>
+</html>

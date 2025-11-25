@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=\, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            text-align: center;
+            /* animation: rainbowGlow 0.0s infinite; */
+        }
+        .container{
+            display: flex;
+
+        }
+        .circle{
+            width: 100px;
+            height: 100px;
+            border: rgb(0, 0, 0) 10px solid;
+            border-radius: 50%;
+            margin-left: 180px;
+            position: relative;
+             animation: rainbowGlow 0.1s infinite;
+            
+        }
+        .circle1{
+            width: 100px;
+            height: 100px;
+            border: rgb(0, 0, 0) 10px solid;
+            border-radius: 50%;
+            position: absolute;
+            margin-left: 320px;
+             animation: rainbowGlow 0.1s infinite;
+
+        }
+        .triangle{
+            animation: rainbowGlow 5s infinite;
+        }
+        .triangle1{
+            display: flex;
+            width: 0;
+            height: 0;
+            border-left: 0px solid transparent;
+            border-right: 100px solid transparent;
+            border-bottom: 100px solid rgb(255, 255, 255);
+            margin-top: -30px;
+            margin-bottom: 20px;
+            margin-left: 170px;
+            z-index: 2;
+           
+        }
+        .mouth{
+
+            display: flex;
+            width: 150px;
+            height: 50px;
+            margin-top: 225px;
+            margin-left: -75px;
+            gap: 5px;
+        }
+        .mouth1{
+
+            display: flex;
+            width: 150px;
+            height: 50px;
+            margin-top: 250px;
+            margin-left: -150px;
+            gap: 5px;
+        }
+        .teeth{
+            animation: rainbowGlow 0.5s infinite;
+            width: 20px;
+            display: flex;
+            height: 20px;
+            position: relative;
+            border-bottom-left-radius: 5px;
+            border-bottom-right-radius: 5px;
+            
+        }
+        .face{
+            border: 2px solid black;
+            width: 500px;
+            height: 400px;
+            margin: auto;
+            text-align: center;
+            border-radius: 50%;
+            background-color: rgb(237, 255, 174);
+            z-index: -1;
+        }
+        .stick{
+            rotate: calc(65deg);
+            width: 5px;
+            height: 210px;
+            background-color: rgb(0, 0, 0);
+            margin-left: 90px;
+            margin-top: 20px;
+            position: absolute;
+
+
+        }
+        .stick1{
+            rotate: calc(90deg);
+            width: 5px;
+            height: 25px;
+            background-color: rgb(0, 0, 0);
+            margin-left: 310px;
+            margin-top: 50px;
+            position: absolute;
+ 
+
+        }
+        .img{
+            width: 150px;
+            height: 130px;
+            margin-left: -57px;
+            margin-top: 80px;
+            position: absolute;
+            transform: scaleX(-1);
+        }
+        .img1{
+            width: 120px;
+            height: 110px;
+            margin-left: -290px;
+            margin-top: 110px;
+            position: absolute;
+            /* transform: scaleX(-1); */
+
+            /* rotate: calc(-15deg); */
+        }
+        .img2{
+            width: 550px;
+            height: 310px;
+            margin-left: -320px;
+            margin-top: 240px;
+            position: absolute;
+            /* transform: scaleX(-1); */
+
+            /* rotate: calc(-15deg); */
+        }
+
+              @keyframes rainbowGlow {
+        0% { background-color: #ff0000; }
+        14% { background-color: #ff7f00; }
+        28% { background-color: #ffff00; }
+        42% { background-color: #00ff00; }
+        57% { background-color: #0000ff; }
+        71% { background-color: #4b0082; }
+        85% { background-color: #8f00ff; }
+        100% { background-color: #ff0000; }
+      }
+    </style>
+</head>
+<body>
+
+
+    <div class="face">
+
+    
+    <div class="container">      
+        <!-- <div class="triangle">      -->
+        <!-- </div> -->
+        <!-- <div class="triangle1">      -->
+        <!-- </div> -->
+        <div class="circle">
+        </div>
+        <div class="circle1">
+        </div>
+        <div class="stick">
+
+        </div>
+        <div class="stick1">
+
+        </div>
+        <div>
+            <img class="img" src="png-transparent-human-nose-illustration-nose-euclidean-icon-human-nose-face-people-human-thumbnail-removebg-preview.png" alt="">
+            <img class="img1" src="pngimg.com - ear_PNG35700.png" alt="">
+            <img class="img2" src="beard-png-image--beard-png-image-6.png" alt="">
+        </div>
+        <div class="nose">
+
+        </div>
+      
+        <div class="mouth">
+            <div class="teeth">
+            </div>
+            <div class="teeth">
+            </div>
+            <div class="teeth">
+            </div>
+            <div class="teeth">
+            </div>
+            <div class="teeth">
+            </div>
+            <div class="teeth">
+            </div>
+            <div class="teeth">
+            </div>
+            <div class="teeth">
+            </div>
+        </div>
+        <div class="mouth1">
+            <div class="teeth">
+            </div>
+            <div class="teeth">
+            </div>
+            <div class="teeth">
+            </div>
+            <div class="teeth">
+            </div>
+            <div class="teeth">
+            </div>
+            <div class="teeth">
+            </div>
+            <div class="teeth">
+            </div>
+            <div class="teeth">
+            </div>
+        </div>
+       
+
+    </div>
+
+
+    </body>
+</html>
